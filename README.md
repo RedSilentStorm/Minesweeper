@@ -10,6 +10,16 @@ This project is a terminal-based implementation of the classic Minesweeper game,
 * Flagging System: Allows players to mark suspected mine locations to prevent accidental detonation.
 * Terminal Visualization: Utilizes ANSI escape codes for grid rendering and status updates.
 
+## Gameplay
+
+| Start of the game | Mid-game with flags |
+| :---: | :---: |
+| ![Start of the game](https://github.com/user-attachments/assets/fcfdee67-2620-4349-9cc6-0c1b5da5f4d9) | ![Mid-game with flags](https://github.com/user-attachments/assets/af837eec-3db4-4fde-b373-ef2bcb89c65f) |
+
+| Victory | Game over |
+| :---: | :---: |
+| ![Victory](https://github.com/user-attachments/assets/dfdb9953-e409-4f2f-a2a9-1ba7abe8875d) | ![Game over](https://github.com/user-attachments/assets/1fbec11d-83db-4992-b3de-04fff80ae667) |
+
 ## Technical Implementation
 
 The following core functions are implemented using x86 Assembly to handle low-level operations:
